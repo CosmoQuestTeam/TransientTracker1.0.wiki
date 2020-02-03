@@ -4,7 +4,7 @@ Transient Tracker is build using [ImageJ](https://imagej.net/Welcome).
 
 ![Transient Trackers Feature Map](https://cosmoquest.s3.amazonaws.com/WebImages/TransientTracker+Feature+Map.png)
 
-Features
+# Features
 * Utilities
   * Image Math
     * Stats: Ave, Mean, Median
