@@ -2,7 +2,7 @@ Welcome to the TransientTracker1.0 wiki!
 
 Transient Tracker is build using [ImageJ](https://imagej.nih.gov/ij/).
 
-![Transient Trackers Feature Map](https://drive.google.com/open?id=1N88TAY9d0cw6wwMc7AiU0mNHDFoIT8lL)
+![Transient Trackers Feature Map](https://cosmoquest.s3.amazonaws.com/WebImages/TransientTracker+Feature+Map.png)
 
 Features
 * Utilities
