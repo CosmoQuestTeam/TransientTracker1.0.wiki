@@ -1,8 +1,13 @@
 Welcome to the TransientTracker1.0 wiki!
 
-Transient Tracker is build using [ImageJ](https://imagej.net/Welcome). ([Forum Here](https://forum.image.sc/))
+Transient Tracker is built using [ImageJ](https://imagej.net/Welcome). ([Forum Here](https://forum.image.sc/))
 
 ![Transient Trackers Feature Map](https://cosmoquest.s3.amazonaws.com/WebImages/TransientTracker+Feature+Map.png)
+
+# Getting Started
+* Requirements
+    * 
+* System Setup
 
 # Features
 * Utilities
